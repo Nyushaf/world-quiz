@@ -1,0 +1,64 @@
+body {
+    background-color: aqua;
+    background-image: url("https://images.unsplash.com/photo-1498354178607-a79df2916198?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=988&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    font-family: 'Oswald', sans-serif;
+}
+.container {
+    border: none;
+    background-color: rgba(104, 75, 50, 0.741);
+    padding: 30px;
+    height: 100vh;
+    border-radius: 30px;
+}
+.questions {
+    padding: 30px;
+}
+label {
+    font-size: 18px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+form {
+    display: flex;
+    width: 800px;
+    padding: 30px;
+    flex-wrap: wrap;
+    color: beige;
+    text-shadow: 2px 2px 8px black;
+}
+.btn {
+    background-color: rgba(104, 75, 50);
+    color: beige;
+    width: 100%;
+    border: 1px solid beige;
+    padding: 15px;
+    font-size: 20px;
+    margin-top: 30px;
+    font-family: 'Oswald', sans-serif;
+    border-radius: 30px;
+    text-shadow: 2px 2px 8px black;
+}
+.header {
+    display: flex;
+    justify-content: center;
+}
+#typeHeader {
+    font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    margin-bottom: 0px;
+    margin-top: 15px;
+    background: linear-gradient(to left, beige, rgb(188, 84, 10));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+#showPoints {
+    margin: auto;
+    margin-top: 10px;
+    font-size: 20px;
+}

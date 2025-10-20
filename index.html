@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 id="typeHeader"></h1>
+        </div>
+        <form>
+            <div class="questions">
+                <label>Вопрос 1. Сколько континентов в мире?</label>
+                <input type="radio" name="question1">2
+                <input type="radio" name="question1">8
+                <input type="radio" name="question1">4
+                <input type="radio" name="question1" id="answerOne">6
+            </div>
+
+            <div class="questions">
+                <label>Вопрос 2. Назовите столицу Канады?</label>
+                <input type="radio" name="question2">Торонто
+                <input type="radio" name="question2" id="answerTwo">Оттава
+                <input type="radio" name="question2">Ванкувер
+                <input type="radio" name="question2">Манитоба
+            </div>
+
+            <div class="questions">
+                <label>Вопрос 3. Самая длинная река в мире?</label>
+                <input type="radio" name="question3">Амазонка
+                <input type="radio" name="question3">Миссисипи
+                <input type="radio" name="question3" id="answerThree">Нил
+                <input type="radio" name="question3">Волга
+            </div>
+
+            <div class="questions">
+                <label>Вопрос 4. В какой стране самая длинная береговая линия?</label>
+                <input type="radio" name="question4">Россия
+                <input type="radio" name="question4">США
+                <input type="radio" name="question4" id="answerFour">Канада
+                <input type="radio" name="question4">Бразилия
+            </div>
+
+            <div class="questions">
+                <label>Вопрос 5. Самая маленькая страна в мире?</label>
+                <input type="radio" name="question5">Италия
+                <input type="radio" name="question5" id="answerFive">Ватикан
+                <input type="radio" name="question5">Сербия
+                <input type="radio" name="question5">Ливан
+            </div>
+            <button type="submit" class="btn">Отправить ответы</button>
+            <p id="showPoints"></p>
+        </form>
+
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
